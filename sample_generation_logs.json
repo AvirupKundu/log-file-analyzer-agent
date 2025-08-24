@@ -1,0 +1,1202 @@
+[
+  {
+    "timestamp": "2025-08-21 01:07:39.757099",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000001",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-23 09:31:39.757118",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Fuel consumption rate: 204.9 gallons/hour",
+    "event_id": "GEN_000002",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-17 21:17:39.757137",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000003",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-24 07:20:39.757148",
+    "severity": "WARNING",
+    "unit": "SOLAR_FARM_B",
+    "message": "Generator output: 90.9 MW",
+    "event_id": "GEN_000004",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-23 14:13:39.757161",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Fuel consumption rate: 328.3 gallons/hour",
+    "event_id": "GEN_000005",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-22 04:02:39.757175",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000006",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-20 13:18:39.757186",
+    "severity": "INFO",
+    "unit": "UNIT_2",
+    "message": "Turbine efficiency: 91.4%",
+    "event_id": "GEN_000007",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-24 15:33:39.757199",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000008",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-24 08:24:39.757242",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Cooling system temperature: 237.8 \u00b0F",
+    "event_id": "GEN_000009",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-22 05:39:39.757258",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000010",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-18 02:54:39.757268",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000011",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-18 06:06:39.757278",
+    "severity": "WARNING",
+    "unit": "SOLAR_FARM_B",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000012",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-18 19:55:39.757304",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000013",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-18 03:23:39.757314",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Generator output: 795.9 MW",
+    "event_id": "GEN_000014",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-24 04:11:39.757335",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000015",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-24 13:42:39.757347",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000016",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-21 11:22:39.757375",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 1061.2 PSI",
+    "event_id": "GEN_000017",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-24 17:04:39.757389",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 1017.4 PSI",
+    "event_id": "GEN_000018",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-20 10:48:39.757404",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Steam pressure: 1107.7 PSI",
+    "event_id": "GEN_000019",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-23 10:02:39.757417",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000020",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-19 12:32:39.757428",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000021",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-18 03:00:39.757438",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000022",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-22 17:51:39.757453",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Fuel consumption rate: 339.2 gallons/hour",
+    "event_id": "GEN_000023",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-20 00:28:39.757467",
+    "severity": "INFO",
+    "unit": "UNIT_3",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000024",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-18 17:38:39.757478",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Steam pressure: 1005.1 PSI",
+    "event_id": "GEN_000025",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-19 04:02:39.757491",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000026",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-23 00:50:39.757503",
+    "severity": "ERROR",
+    "unit": "WIND_FARM_A",
+    "message": "Fuel consumption rate: 304.0 gallons/hour",
+    "event_id": "GEN_000027",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-23 07:09:39.757522",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Cooling system temperature: 242.4 \u00b0F",
+    "event_id": "GEN_000028",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-20 07:46:39.757537",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000029",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-22 22:16:39.757548",
+    "severity": "WARNING",
+    "unit": "SOLAR_FARM_B",
+    "message": "Generator output: 330.5 MW",
+    "event_id": "GEN_000030",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-20 16:26:39.757615",
+    "severity": "ERROR",
+    "unit": "WIND_FARM_A",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000031",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-24 09:33:39.757629",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Fuel consumption rate: 160.5 gallons/hour",
+    "event_id": "GEN_000032",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-22 18:26:39.757645",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Steam pressure: 852.8 PSI",
+    "event_id": "GEN_000033",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-21 19:12:39.757659",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Turbine efficiency: 89.2%",
+    "event_id": "GEN_000034",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-22 18:55:39.757728",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Turbine efficiency: 88.7%",
+    "event_id": "GEN_000035",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-20 09:53:39.757743",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Steam pressure: 1048.7 PSI",
+    "event_id": "GEN_000036",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-24 19:38:39.757757",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000037",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-21 04:44:39.757767",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Cooling system temperature: 239.3 \u00b0F",
+    "event_id": "GEN_000038",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-20 00:11:39.757781",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Fuel consumption rate: 344.1 gallons/hour",
+    "event_id": "GEN_000039",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-19 03:34:39.757793",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Steam pressure: 1036.6 PSI",
+    "event_id": "GEN_000040",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-19 08:38:39.757806",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Fuel consumption rate: 366.2 gallons/hour",
+    "event_id": "GEN_000041",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-24 04:41:39.757820",
+    "severity": "INFO",
+    "unit": "UNIT_2",
+    "message": "Fuel consumption rate: 424.7 gallons/hour",
+    "event_id": "GEN_000042",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-21 07:50:39.757837",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000043",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-21 11:59:39.757848",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Cooling system temperature: 228.2 \u00b0F",
+    "event_id": "GEN_000044",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-24 20:23:39.757861",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Fuel consumption rate: 213.1 gallons/hour",
+    "event_id": "GEN_000045",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-22 05:20:39.757874",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Cooling system temperature: 221.7 \u00b0F",
+    "event_id": "GEN_000046",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-23 17:10:39.757887",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 1006.7 PSI",
+    "event_id": "GEN_000047",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-24 16:13:39.757900",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Fuel consumption rate: 180.1 gallons/hour",
+    "event_id": "GEN_000048",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-23 16:27:39.757913",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Generator output: 248.4 MW",
+    "event_id": "GEN_000049",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-20 14:55:39.757928",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 1125.4 PSI",
+    "event_id": "GEN_000050",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-18 09:21:39.757945",
+    "severity": "INFO",
+    "unit": "UNIT_2",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000051",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-18 21:40:39.757957",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 880.7 PSI",
+    "event_id": "GEN_000052",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-17 23:41:39.758311",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000053",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-19 04:31:39.758356",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Cooling system temperature: 226.0 \u00b0F",
+    "event_id": "GEN_000054",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-20 18:36:39.758374",
+    "severity": "WARNING",
+    "unit": "SOLAR_FARM_B",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000055",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-23 07:57:39.758386",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 830.1 PSI",
+    "event_id": "GEN_000056",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-19 19:33:39.758400",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000057",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-20 15:53:39.758411",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000058",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-18 10:10:39.758422",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000059",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-22 19:25:39.758433",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000060",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-23 00:23:39.758444",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Steam pressure: 959.4 PSI",
+    "event_id": "GEN_000061",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-22 20:18:39.758458",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000062",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-20 13:55:39.758468",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000063",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-19 22:50:39.758479",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000064",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-20 04:38:39.758489",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Fuel consumption rate: 133.6 gallons/hour",
+    "event_id": "GEN_000065",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-24 13:33:39.758515",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000066",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-24 15:08:39.758525",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Generator output: 285.5 MW",
+    "event_id": "GEN_000067",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-23 22:21:39.758545",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Cooling system temperature: 219.7 \u00b0F",
+    "event_id": "GEN_000068",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-19 12:23:39.758560",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Fuel consumption rate: 224.0 gallons/hour",
+    "event_id": "GEN_000069",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-23 00:47:39.758573",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Cooling system temperature: 215.3 \u00b0F",
+    "event_id": "GEN_000070",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-18 07:14:39.758638",
+    "severity": "INFO",
+    "unit": "UNIT_2",
+    "message": "Generator output: 166.1 MW",
+    "event_id": "GEN_000071",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-24 17:38:39.758653",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000072",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-20 06:28:39.758664",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Turbine efficiency: 85.5%",
+    "event_id": "GEN_000073",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-23 15:49:39.758680",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Turbine efficiency: 86.3%",
+    "event_id": "GEN_000074",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-17 23:57:39.758695",
+    "severity": "INFO",
+    "unit": "UNIT_3",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000075",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-23 23:01:39.758705",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000076",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-19 22:16:39.758715",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000077",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-23 23:40:39.758726",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000078",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-19 21:26:39.758736",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Cooling system temperature: 236.0 \u00b0F",
+    "event_id": "GEN_000079",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-22 19:30:39.758750",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Generator output: 792.3 MW",
+    "event_id": "GEN_000080",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-18 17:45:39.758763",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000081",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-23 01:45:39.758773",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Cooling system temperature: 189.4 \u00b0F",
+    "event_id": "GEN_000082",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-18 19:16:39.758786",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000083",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-22 04:59:39.758796",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Generator output: 798.7 MW",
+    "event_id": "GEN_000084",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-21 07:18:39.758809",
+    "severity": "INFO",
+    "unit": "UNIT_3",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000085",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-19 05:46:39.758820",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000086",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-21 22:47:39.758830",
+    "severity": "INFO",
+    "unit": "UNIT_3",
+    "message": "Generator output: 635.3 MW",
+    "event_id": "GEN_000087",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-19 20:04:39.758842",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000088",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-19 11:57:39.758853",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Steam pressure: 963.0 PSI",
+    "event_id": "GEN_000089",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-21 03:16:39.758866",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000090",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-17 22:54:39.758884",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000091",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-20 16:33:39.758895",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 810.5 PSI",
+    "event_id": "GEN_000092",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-23 15:46:39.758968",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000093",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-23 00:03:39.758981",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000094",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-18 07:14:39.758991",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000095",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-20 22:38:39.759002",
+    "severity": "WARNING",
+    "unit": "SOLAR_FARM_B",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000096",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-21 09:45:39.759012",
+    "severity": "INFO",
+    "unit": "UNIT_3",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000097",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-20 10:26:39.759023",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000098",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-21 22:59:39.759034",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Steam pressure: 990.7 PSI",
+    "event_id": "GEN_000099",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-21 15:19:39.759048",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000100",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-23 14:20:39.759058",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000101",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-21 01:50:39.759069",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Cooling system temperature: 216.9 \u00b0F",
+    "event_id": "GEN_000102",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-22 16:50:39.759082",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 1037.0 PSI",
+    "event_id": "GEN_000103",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-18 16:14:39.759095",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000104",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-20 18:02:39.759106",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000105",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-20 19:45:39.759116",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Cooling system temperature: 205.9 \u00b0F",
+    "event_id": "GEN_000106",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-22 17:45:39.759129",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000107",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-18 16:13:39.759139",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Turbine efficiency: 86.0%",
+    "event_id": "GEN_000108",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-18 02:13:39.759152",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Generator output: 712.2 MW",
+    "event_id": "GEN_000109",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-22 11:12:39.759165",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Generator output: 686.5 MW",
+    "event_id": "GEN_000110",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-23 14:59:39.759178",
+    "severity": "INFO",
+    "unit": "UNIT_3",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000111",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-23 08:58:39.759189",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Generator output: 614.6 MW",
+    "event_id": "GEN_000112",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-21 10:38:39.759205",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Generator output: 742.6 MW",
+    "event_id": "GEN_000113",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-20 06:58:39.759219",
+    "severity": "WARNING",
+    "unit": "SOLAR_FARM_B",
+    "message": "Steam pressure: 992.0 PSI",
+    "event_id": "GEN_000114",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-21 19:15:39.759232",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Turbine efficiency: 89.4%",
+    "event_id": "GEN_000115",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-19 21:17:39.759248",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000116",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-24 17:54:39.759259",
+    "severity": "INFO",
+    "unit": "UNIT_2",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000117",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-21 00:26:39.759270",
+    "severity": "INFO",
+    "unit": "UNIT_2",
+    "message": "Generator output: 559.1 MW",
+    "event_id": "GEN_000118",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-23 04:06:39.759283",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Generator output: 551.9 MW",
+    "event_id": "GEN_000119",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-22 12:32:39.759295",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 1039.7 PSI",
+    "event_id": "GEN_000120",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-20 04:11:39.759308",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000121",
+    "operator": "OP_8"
+  },
+  {
+    "timestamp": "2025-08-19 03:04:39.759319",
+    "severity": "ERROR",
+    "unit": "WIND_FARM_A",
+    "message": "Steam pressure: 987.2 PSI",
+    "event_id": "GEN_000122",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-18 13:51:39.759332",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000123",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-19 21:52:39.759342",
+    "severity": "ERROR",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000124",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-19 13:32:39.759352",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Cooling system temperature: 193.2 \u00b0F",
+    "event_id": "GEN_000125",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-20 18:59:39.759366",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000126",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-20 17:09:39.759379",
+    "severity": "ERROR",
+    "unit": "UNIT_2",
+    "message": "Generator output: 364.5 MW",
+    "event_id": "GEN_000127",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-23 22:57:39.759392",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Turbine efficiency: 86.3%",
+    "event_id": "GEN_000128",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-22 05:29:39.759406",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000129",
+    "operator": "OP_9"
+  },
+  {
+    "timestamp": "2025-08-21 08:08:39.759416",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000130",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-24 04:00:39.759427",
+    "severity": "ERROR",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit shutdown procedure completed",
+    "event_id": "GEN_000131",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-20 21:03:39.759440",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Fuel consumption rate: 171.1 gallons/hour",
+    "event_id": "GEN_000132",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-21 02:10:39.759454",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Steam pressure: 1149.7 PSI",
+    "event_id": "GEN_000133",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-22 10:09:39.759467",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000134",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-22 01:56:39.759477",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Steam pressure: 1190.1 PSI",
+    "event_id": "GEN_000135",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-23 08:38:39.759501",
+    "severity": "INFO",
+    "unit": "WIND_FARM_A",
+    "message": "Generator output: 122.0 MW",
+    "event_id": "GEN_000136",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-22 08:47:39.759512",
+    "severity": "INFO",
+    "unit": "UNIT_2",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000137",
+    "operator": "OP_6"
+  },
+  {
+    "timestamp": "2025-08-19 15:04:39.759521",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000138",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-18 09:25:39.759530",
+    "severity": "INFO",
+    "unit": "UNIT_1",
+    "message": "Fuel consumption rate: 393.7 gallons/hour",
+    "event_id": "GEN_000139",
+    "operator": "OP_5"
+  },
+  {
+    "timestamp": "2025-08-18 10:42:39.759542",
+    "severity": "INFO",
+    "unit": "UNIT_3",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000140",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-21 02:43:39.759552",
+    "severity": "INFO",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000141",
+    "operator": "OP_7"
+  },
+  {
+    "timestamp": "2025-08-21 14:13:39.759562",
+    "severity": "WARNING",
+    "unit": "SOLAR_FARM_B",
+    "message": "Unit startup sequence initiated",
+    "event_id": "GEN_000142",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-20 01:19:39.759574",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000143",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-20 05:27:39.759616",
+    "severity": "ERROR",
+    "unit": "UNIT_3",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000144",
+    "operator": "OP_2"
+  },
+  {
+    "timestamp": "2025-08-23 11:33:39.759633",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Turbine efficiency: 91.2%",
+    "event_id": "GEN_000145",
+    "operator": "OP_4"
+  },
+  {
+    "timestamp": "2025-08-19 04:48:39.759647",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000146",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-20 22:27:39.759657",
+    "severity": "WARNING",
+    "unit": "UNIT_3",
+    "message": "Cooling system temperature: 192.7 \u00b0F",
+    "event_id": "GEN_000147",
+    "operator": "OP_3"
+  },
+  {
+    "timestamp": "2025-08-19 13:20:39.759722",
+    "severity": "WARNING",
+    "unit": "UNIT_2",
+    "message": "Generator tripped offline",
+    "event_id": "GEN_000148",
+    "operator": "OP_10"
+  },
+  {
+    "timestamp": "2025-08-21 06:26:39.759734",
+    "severity": "WARNING",
+    "unit": "WIND_FARM_A",
+    "message": "Environmental emissions within limits",
+    "event_id": "GEN_000149",
+    "operator": "OP_1"
+  },
+  {
+    "timestamp": "2025-08-23 14:51:39.759745",
+    "severity": "WARNING",
+    "unit": "UNIT_1",
+    "message": "Maintenance window scheduled",
+    "event_id": "GEN_000150",
+    "operator": "OP_3"
+  }
+]

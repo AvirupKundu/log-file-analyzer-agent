@@ -1,0 +1,1442 @@
+[
+  {
+    "timestamp": "2025-08-21 23:20:39.759839",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000001",
+    "location": "SECTOR_13"
+  },
+  {
+    "timestamp": "2025-08-21 11:16:39.759865",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000002",
+    "location": "SECTOR_3"
+  },
+  {
+    "timestamp": "2025-08-18 16:53:39.759879",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000003",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-23 08:57:39.759891",
+    "severity": "INFO",
+    "feeder": "FEEDER_201",
+    "message": "Outage detected on circuit FEEDER_201",
+    "event_id": "DIST_000004",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-24 16:58:39.759902",
+    "severity": "WARNING",
+    "feeder": "FEEDER_201",
+    "message": "Outage detected on circuit FEEDER_201",
+    "event_id": "DIST_000005",
+    "location": "SECTOR_3"
+  },
+  {
+    "timestamp": "2025-08-20 06:02:39.759913",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Outage detected on circuit FEEDER_201",
+    "event_id": "DIST_000006",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-24 11:59:39.759925",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000007",
+    "location": "SECTOR_9"
+  },
+  {
+    "timestamp": "2025-08-24 17:11:39.759934",
+    "severity": "WARNING",
+    "feeder": "FEEDER_103",
+    "message": "Outage detected on circuit FEEDER_103",
+    "event_id": "DIST_000008",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-23 07:30:39.759944",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000009",
+    "location": "SECTOR_3"
+  },
+  {
+    "timestamp": "2025-08-21 03:04:39.759954",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000010",
+    "location": "SECTOR_5"
+  },
+  {
+    "timestamp": "2025-08-22 08:32:39.759964",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Fault current detected: 757.1 A",
+    "event_id": "DIST_000011",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-19 11:25:39.759979",
+    "severity": "WARNING",
+    "feeder": "FEEDER_201",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000012",
+    "location": "SECTOR_17"
+  },
+  {
+    "timestamp": "2025-08-18 15:08:39.759988",
+    "severity": "ERROR",
+    "feeder": "FEEDER_101",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000013",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-18 22:24:39.760000",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000014",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-20 17:54:39.760010",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Capacitor bank switched ON",
+    "event_id": "DIST_000015",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-20 07:14:39.760024",
+    "severity": "WARNING",
+    "feeder": "FEEDER_103",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000016",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-24 13:10:39.760083",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000017",
+    "location": "SECTOR_17"
+  },
+  {
+    "timestamp": "2025-08-21 21:46:39.760093",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000018",
+    "location": "SECTOR_9"
+  },
+  {
+    "timestamp": "2025-08-20 16:21:39.760103",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Fault current detected: 2738.5 A",
+    "event_id": "DIST_000019",
+    "location": "SECTOR_17"
+  },
+  {
+    "timestamp": "2025-08-20 22:03:39.760117",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Outage detected on circuit FEEDER_102",
+    "event_id": "DIST_000020",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-19 03:00:39.760131",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000021",
+    "location": "SECTOR_5"
+  },
+  {
+    "timestamp": "2025-08-17 23:20:39.760141",
+    "severity": "WARNING",
+    "feeder": "FEEDER_103",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000022",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-21 15:23:39.760151",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Power restoration completed for 693 customers",
+    "event_id": "DIST_000023",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-22 20:37:39.760181",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000024",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-18 11:08:39.760191",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000025",
+    "location": "SECTOR_17"
+  },
+  {
+    "timestamp": "2025-08-21 12:23:39.760201",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Fault current detected: 2234.5 A",
+    "event_id": "DIST_000026",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-21 07:44:39.760215",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Outage detected on circuit FEEDER_101",
+    "event_id": "DIST_000027",
+    "location": "SECTOR_1"
+  },
+  {
+    "timestamp": "2025-08-23 13:36:39.760226",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000028",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-22 22:10:39.760236",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000029",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-24 02:23:39.760246",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000030",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-19 19:02:39.760256",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Power restoration completed for 1647 customers",
+    "event_id": "DIST_000031",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-22 21:28:39.760269",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000032",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-20 14:30:39.760279",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000033",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-19 08:55:39.760291",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000034",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-24 17:17:39.760301",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Fault current detected: 546.5 A",
+    "event_id": "DIST_000035",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-22 10:38:39.760315",
+    "severity": "INFO",
+    "feeder": "FEEDER_103",
+    "message": "Outage detected on circuit FEEDER_103",
+    "event_id": "DIST_000036",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-24 10:48:39.760326",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000037",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-23 07:38:39.760340",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Outage detected on circuit FEEDER_103",
+    "event_id": "DIST_000038",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-19 17:33:39.760351",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000039",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-19 04:20:39.760361",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Fault current detected: 1682.9 A",
+    "event_id": "DIST_000040",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-21 15:47:39.760380",
+    "severity": "WARNING",
+    "feeder": "FEEDER_103",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000041",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-24 04:51:39.760392",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000042",
+    "location": "SECTOR_9"
+  },
+  {
+    "timestamp": "2025-08-20 01:14:39.760402",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000043",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-22 20:31:39.760411",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000044",
+    "location": "SECTOR_17"
+  },
+  {
+    "timestamp": "2025-08-20 13:06:39.760422",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Power restoration completed for 3395 customers",
+    "event_id": "DIST_000045",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-18 16:56:39.760433",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000046",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-21 17:55:39.760443",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000047",
+    "location": "SECTOR_9"
+  },
+  {
+    "timestamp": "2025-08-20 15:19:39.760453",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000048",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-23 21:48:39.760463",
+    "severity": "ERROR",
+    "feeder": "FEEDER_101",
+    "message": "Capacitor bank switched ON",
+    "event_id": "DIST_000049",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-18 02:24:39.760475",
+    "severity": "INFO",
+    "feeder": "FEEDER_201",
+    "message": "Power restoration completed for 3506 customers",
+    "event_id": "DIST_000050",
+    "location": "SECTOR_19"
+  },
+  {
+    "timestamp": "2025-08-19 06:10:39.760487",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000051",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-21 02:55:39.760497",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Fault current detected: 1832.3 A",
+    "event_id": "DIST_000052",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-20 01:50:39.760510",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Outage detected on circuit FEEDER_202",
+    "event_id": "DIST_000053",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-21 20:00:39.760525",
+    "severity": "INFO",
+    "feeder": "FEEDER_103",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000054",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-21 06:42:39.760535",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000055",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-21 18:07:39.760546",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Capacitor bank switched ON",
+    "event_id": "DIST_000056",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-20 15:10:39.760557",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000057",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-23 20:59:39.760570",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000058",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-18 06:28:39.760580",
+    "severity": "ERROR",
+    "feeder": "FEEDER_101",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000059",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-24 06:53:39.760640",
+    "severity": "ERROR",
+    "feeder": "FEEDER_101",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000060",
+    "location": "SECTOR_1"
+  },
+  {
+    "timestamp": "2025-08-22 15:36:39.760661",
+    "severity": "INFO",
+    "feeder": "FEEDER_201",
+    "message": "Capacitor bank switched ON",
+    "event_id": "DIST_000061",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-23 00:17:39.760674",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000062",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-18 22:21:39.760686",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000063",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-18 18:53:39.760696",
+    "severity": "WARNING",
+    "feeder": "FEEDER_201",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000064",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-18 01:14:39.760707",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000065",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-23 04:31:39.760717",
+    "severity": "WARNING",
+    "feeder": "FEEDER_102",
+    "message": "Capacitor bank switched ON",
+    "event_id": "DIST_000066",
+    "location": "SECTOR_9"
+  },
+  {
+    "timestamp": "2025-08-21 01:42:39.760728",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000067",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-22 07:46:39.760738",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000068",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-18 03:40:39.760749",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000069",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-20 17:41:39.760759",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000070",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-18 14:21:39.760769",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000071",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-22 19:17:39.760779",
+    "severity": "WARNING",
+    "feeder": "FEEDER_201",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000072",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-20 13:47:39.760790",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000073",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-20 17:59:39.760800",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Fault current detected: 2930.7 A",
+    "event_id": "DIST_000074",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-21 09:59:39.760815",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000075",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-24 03:37:39.760826",
+    "severity": "WARNING",
+    "feeder": "FEEDER_103",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000076",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-18 01:02:39.760836",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000077",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-22 13:42:39.760846",
+    "severity": "ERROR",
+    "feeder": "FEEDER_201",
+    "message": "Outage detected on circuit FEEDER_201",
+    "event_id": "DIST_000078",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-21 15:56:39.760861",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000079",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-20 03:56:39.760949",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Outage detected on circuit FEEDER_103",
+    "event_id": "DIST_000080",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-18 01:53:39.760965",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000081",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-23 00:59:39.760975",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Outage detected on circuit FEEDER_202",
+    "event_id": "DIST_000082",
+    "location": "SECTOR_13"
+  },
+  {
+    "timestamp": "2025-08-21 05:55:39.760986",
+    "severity": "INFO",
+    "feeder": "FEEDER_103",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000083",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-20 22:34:39.761016",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Fault current detected: 2662.7 A",
+    "event_id": "DIST_000084",
+    "location": "SECTOR_1"
+  },
+  {
+    "timestamp": "2025-08-24 04:38:39.761049",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000085",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-24 17:51:39.761060",
+    "severity": "ERROR",
+    "feeder": "FEEDER_101",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000086",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-19 08:44:39.761071",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000087",
+    "location": "SECTOR_17"
+  },
+  {
+    "timestamp": "2025-08-20 17:51:39.761082",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000088",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-20 06:38:39.761092",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Fault current detected: 795.5 A",
+    "event_id": "DIST_000089",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-18 03:09:39.761106",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Outage detected on circuit FEEDER_202",
+    "event_id": "DIST_000090",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-20 00:33:39.761117",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000091",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-24 14:16:39.761128",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Outage detected on circuit FEEDER_102",
+    "event_id": "DIST_000092",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-21 17:57:39.761139",
+    "severity": "WARNING",
+    "feeder": "FEEDER_102",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000093",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-20 18:05:39.761155",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000094",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-24 06:15:39.761167",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000095",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-17 22:49:39.761178",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000096",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-21 05:30:39.761189",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000097",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-23 02:16:39.761200",
+    "severity": "WARNING",
+    "feeder": "FEEDER_102",
+    "message": "Power restoration completed for 4881 customers",
+    "event_id": "DIST_000098",
+    "location": "SECTOR_13"
+  },
+  {
+    "timestamp": "2025-08-20 08:05:39.761216",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000099",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-18 12:58:39.761231",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Outage detected on circuit FEEDER_201",
+    "event_id": "DIST_000100",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-18 04:30:39.761243",
+    "severity": "WARNING",
+    "feeder": "FEEDER_201",
+    "message": "Fault current detected: 659.0 A",
+    "event_id": "DIST_000101",
+    "location": "SECTOR_13"
+  },
+  {
+    "timestamp": "2025-08-20 21:37:39.761256",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Power restoration completed for 432 customers",
+    "event_id": "DIST_000102",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-19 19:54:39.761269",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Fault current detected: 2199.7 A",
+    "event_id": "DIST_000103",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-21 15:45:39.761283",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_101",
+    "message": "Outage detected on circuit FEEDER_101",
+    "event_id": "DIST_000104",
+    "location": "SECTOR_9"
+  },
+  {
+    "timestamp": "2025-08-24 08:44:39.761294",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Power restoration completed for 4367 customers",
+    "event_id": "DIST_000105",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-21 13:02:39.761306",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000106",
+    "location": "SECTOR_19"
+  },
+  {
+    "timestamp": "2025-08-24 06:13:39.761318",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000107",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-20 15:52:39.761329",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000108",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-21 09:41:39.761340",
+    "severity": "INFO",
+    "feeder": "FEEDER_103",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000109",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-21 01:50:39.761351",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000110",
+    "location": "SECTOR_19"
+  },
+  {
+    "timestamp": "2025-08-18 06:09:39.761361",
+    "severity": "INFO",
+    "feeder": "FEEDER_103",
+    "message": "Outage detected on circuit FEEDER_103",
+    "event_id": "DIST_000111",
+    "location": "SECTOR_1"
+  },
+  {
+    "timestamp": "2025-08-24 19:46:39.761372",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000112",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-18 11:24:39.761383",
+    "severity": "WARNING",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000113",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-20 01:02:39.761393",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_101",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000114",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-22 15:36:39.761403",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000115",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-18 07:18:39.761413",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000116",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-22 17:50:39.761424",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000117",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-18 18:15:39.761434",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000118",
+    "location": "SECTOR_19"
+  },
+  {
+    "timestamp": "2025-08-19 12:21:39.761448",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Outage detected on circuit FEEDER_102",
+    "event_id": "DIST_000119",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-22 04:17:39.761459",
+    "severity": "INFO",
+    "feeder": "FEEDER_103",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000120",
+    "location": "SECTOR_1"
+  },
+  {
+    "timestamp": "2025-08-23 07:04:39.761474",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000121",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-22 16:17:39.761486",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000122",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-18 07:11:39.761496",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000123",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-23 14:58:39.761506",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Outage detected on circuit FEEDER_101",
+    "event_id": "DIST_000124",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-23 12:31:39.761517",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Outage detected on circuit FEEDER_102",
+    "event_id": "DIST_000125",
+    "location": "SECTOR_19"
+  },
+  {
+    "timestamp": "2025-08-24 08:13:39.761527",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000126",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-19 05:54:39.761538",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Power restoration completed for 4425 customers",
+    "event_id": "DIST_000127",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-18 06:37:39.761550",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Capacitor bank switched ON",
+    "event_id": "DIST_000128",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-20 15:23:39.761562",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Capacitor bank switched ON",
+    "event_id": "DIST_000129",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-21 09:27:39.761574",
+    "severity": "WARNING",
+    "feeder": "FEEDER_103",
+    "message": "Power restoration completed for 513 customers",
+    "event_id": "DIST_000130",
+    "location": "SECTOR_19"
+  },
+  {
+    "timestamp": "2025-08-21 07:44:39.761621",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Power restoration completed for 1895 customers",
+    "event_id": "DIST_000131",
+    "location": "SECTOR_13"
+  },
+  {
+    "timestamp": "2025-08-18 03:04:39.761644",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000132",
+    "location": "SECTOR_9"
+  },
+  {
+    "timestamp": "2025-08-24 14:29:39.761655",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000133",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-21 16:24:39.761666",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000134",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-22 18:47:39.761677",
+    "severity": "WARNING",
+    "feeder": "FEEDER_102",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000135",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-17 21:09:39.761688",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000136",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-22 12:37:39.761699",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Outage detected on circuit FEEDER_202",
+    "event_id": "DIST_000137",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-23 03:27:39.761714",
+    "severity": "INFO",
+    "feeder": "FEEDER_201",
+    "message": "Fault current detected: 1941.2 A",
+    "event_id": "DIST_000138",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-18 20:07:39.761731",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000139",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-18 07:59:39.761742",
+    "severity": "ERROR",
+    "feeder": "FEEDER_101",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000140",
+    "location": "SECTOR_12"
+  },
+  {
+    "timestamp": "2025-08-22 05:31:39.761753",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000141",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-21 17:35:39.761865",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000142",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-23 07:35:39.761876",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Fault current detected: 1535.0 A",
+    "event_id": "DIST_000143",
+    "location": "SECTOR_3"
+  },
+  {
+    "timestamp": "2025-08-24 14:09:39.761890",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Fault current detected: 2231.8 A",
+    "event_id": "DIST_000144",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-18 14:40:39.761903",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000145",
+    "location": "SECTOR_8"
+  },
+  {
+    "timestamp": "2025-08-22 23:14:39.761914",
+    "severity": "INFO",
+    "feeder": "FEEDER_201",
+    "message": "Power restoration completed for 2268 customers",
+    "event_id": "DIST_000146",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-22 08:09:39.761926",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Power restoration completed for 4726 customers",
+    "event_id": "DIST_000147",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-19 10:48:39.761938",
+    "severity": "INFO",
+    "feeder": "FEEDER_103",
+    "message": "Fault current detected: 701.6 A",
+    "event_id": "DIST_000148",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-24 15:28:39.761951",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_101",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000149",
+    "location": "SECTOR_11"
+  },
+  {
+    "timestamp": "2025-08-20 14:04:39.761964",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000150",
+    "location": "SECTOR_3"
+  },
+  {
+    "timestamp": "2025-08-23 23:49:39.761974",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Fault current detected: 2396.0 A",
+    "event_id": "DIST_000151",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-24 13:40:39.761987",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Outage detected on circuit FEEDER_103",
+    "event_id": "DIST_000152",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-20 00:56:39.761999",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Outage detected on circuit FEEDER_201",
+    "event_id": "DIST_000153",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-23 23:11:39.762009",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000154",
+    "location": "SECTOR_19"
+  },
+  {
+    "timestamp": "2025-08-19 03:39:39.762020",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000155",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-23 01:19:39.762030",
+    "severity": "ERROR",
+    "feeder": "FEEDER_102",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000156",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-24 20:25:39.762041",
+    "severity": "INFO",
+    "feeder": "FEEDER_101",
+    "message": "Power restoration completed for 1214 customers",
+    "event_id": "DIST_000157",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-18 18:36:39.762057",
+    "severity": "WARNING",
+    "feeder": "FEEDER_103",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000158",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-23 04:19:39.762068",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_201",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000159",
+    "location": "SECTOR_4"
+  },
+  {
+    "timestamp": "2025-08-18 06:45:39.762079",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000160",
+    "location": "SECTOR_13"
+  },
+  {
+    "timestamp": "2025-08-19 15:30:39.762089",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000161",
+    "location": "SECTOR_13"
+  },
+  {
+    "timestamp": "2025-08-23 01:24:39.762100",
+    "severity": "WARNING",
+    "feeder": "FEEDER_202",
+    "message": "Power restoration completed for 2311 customers",
+    "event_id": "DIST_000162",
+    "location": "SECTOR_3"
+  },
+  {
+    "timestamp": "2025-08-24 15:21:39.762118",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_102",
+    "message": "Power restoration completed for 1337 customers",
+    "event_id": "DIST_000163",
+    "location": "SECTOR_10"
+  },
+  {
+    "timestamp": "2025-08-24 06:38:39.762130",
+    "severity": "WARNING",
+    "feeder": "FEEDER_102",
+    "message": "Fault current detected: 1378.2 A",
+    "event_id": "DIST_000164",
+    "location": "SECTOR_16"
+  },
+  {
+    "timestamp": "2025-08-20 04:36:39.762144",
+    "severity": "ERROR",
+    "feeder": "FEEDER_202",
+    "message": "Outage detected on circuit FEEDER_202",
+    "event_id": "DIST_000165",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-20 01:38:39.762155",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_101",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000166",
+    "location": "SECTOR_7"
+  },
+  {
+    "timestamp": "2025-08-24 03:12:39.762165",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000167",
+    "location": "SECTOR_5"
+  },
+  {
+    "timestamp": "2025-08-18 08:58:39.762177",
+    "severity": "ERROR",
+    "feeder": "FEEDER_101",
+    "message": "Equipment failure reported",
+    "event_id": "DIST_000168",
+    "location": "SECTOR_15"
+  },
+  {
+    "timestamp": "2025-08-21 20:59:39.762207",
+    "severity": "WARNING",
+    "feeder": "FEEDER_201",
+    "message": "Capacitor bank switched OFF",
+    "event_id": "DIST_000169",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-19 12:46:39.762222",
+    "severity": "ERROR",
+    "feeder": "FEEDER_103",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000170",
+    "location": "SECTOR_18"
+  },
+  {
+    "timestamp": "2025-08-18 01:22:39.762233",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Planned maintenance outage started",
+    "event_id": "DIST_000171",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-22 15:56:39.762244",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Power restoration completed for 3677 customers",
+    "event_id": "DIST_000172",
+    "location": "SECTOR_6"
+  },
+  {
+    "timestamp": "2025-08-18 18:13:39.762256",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_103",
+    "message": "Service restoration in progress",
+    "event_id": "DIST_000173",
+    "location": "SECTOR_14"
+  },
+  {
+    "timestamp": "2025-08-22 19:23:39.762267",
+    "severity": "INFO",
+    "feeder": "FEEDER_102",
+    "message": "Outage detected on circuit FEEDER_102",
+    "event_id": "DIST_000174",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-20 09:00:39.762279",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_101",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000175",
+    "location": "SECTOR_3"
+  },
+  {
+    "timestamp": "2025-08-24 18:56:39.762289",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Outage detected on circuit FEEDER_202",
+    "event_id": "DIST_000176",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-24 03:32:39.762304",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Voltage regulator adjustment required",
+    "event_id": "DIST_000177",
+    "location": "SECTOR_20"
+  },
+  {
+    "timestamp": "2025-08-24 09:45:39.762315",
+    "severity": "CRITICAL",
+    "feeder": "FEEDER_202",
+    "message": "Power restoration completed for 4686 customers",
+    "event_id": "DIST_000178",
+    "location": "SECTOR_1"
+  },
+  {
+    "timestamp": "2025-08-18 18:43:39.762327",
+    "severity": "INFO",
+    "feeder": "FEEDER_202",
+    "message": "Tree contact alarm",
+    "event_id": "DIST_000179",
+    "location": "SECTOR_2"
+  },
+  {
+    "timestamp": "2025-08-19 11:43:39.762342",
+    "severity": "WARNING",
+    "feeder": "FEEDER_101",
+    "message": "Load imbalance warning",
+    "event_id": "DIST_000180",
+    "location": "SECTOR_9"
+  }
+]

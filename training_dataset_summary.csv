@@ -1,0 +1,39 @@
+category,input,output
+Error Classification,Classify the following log entry and identify the issue type: '2024-01-15 14:23:45.123 ERROR TRANSFO...,"**Issue Classification: CRITICAL TEMPERATURE ALERT**
+
+**Issue Type:** Equipment Overheating
+**Severi..."
+Error Classification,Analyze this SCADA log: '2024-01-15 09:15:22.456 CRITICAL RTU_002 Communication timeout with device ...,"**Issue Classification: COMMUNICATION FAILURE**
+
+**Issue Type:** Network/Communication Loss
+**Severi..."
+Pattern Analysis,"What pattern do you see in these logs and what does it indicate?
+Log 1: '2024-01-15 10:00:00 WARNING...","**Pattern Analysis: CASCADING LOAD IMBALANCE**
+
+**Identified Pattern:** Sequential load imbalance wa..."
+Root Cause Analysis,"Perform root cause analysis on this sequence of logs:
+1. '2024-01-15 13:45:12 INFO UNIT_2 Generator ...","**ROOT CAUSE ANALYSIS: GENERATOR UNIT_2 TRIP**
+
+**Event Sequence Analysis:**
+1. **13:45:12** - Norma..."
+Performance Monitoring,Analyze the performance metrics in this log: '2024-01-15 16:20:33 INFO WIND_FARM_A Generator output:...,"**PERFORMANCE ANALYSIS: WIND_FARM_A**
+
+**Current Performance Metrics:**
+- Power Output: 125.8 MW
+- S..."
+Security Analysis,Assess the security implications of this log: '2024-01-15 11:30:45 WARNING SUBSTATION_A Manual opera...,"**SECURITY ASSESSMENT: MANUAL INTERVENTION REQUIRED**
+
+**Security Risk Level:** MEDIUM
+**Event Type:..."
+Predictive Maintenance,"Based on this maintenance log, what preventive actions should be taken? '2024-01-15 08:15:20 INFO BR...","**PREDICTIVE MAINTENANCE ANALYSIS: BREAKER_CB01**
+
+**Current Status:** Maintenance Required (System ..."
+Error Classification,Classify this power system log: '2024-01-16 22:15:30 ERROR FEEDER_201 Outage detected on circuit FEE...,"**Issue Classification: DISTRIBUTION OUTAGE**
+
+**Issue Type:** Circuit Outage
+**Severity:** HIGH
+**C..."
+Error Classification,What does this generation log indicate? '2024-01-16 14:45:12 WARNING SOLAR_FARM_B Generator output: ...,"**PERFORMANCE ANALYSIS: SOLAR_FARM_B**
+
+**Issue Type:** Reduced Solar Generation
+**Severity:** MEDIU..."

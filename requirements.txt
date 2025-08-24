@@ -1,0 +1,38 @@
+# SCE Log Analysis System Requirements
+# Core framework dependencies
+flask
+streamlit
+pandas
+numpy
+
+# AI and ML dependencies
+openai
+sentence-transformers
+transformers
+torch
+tiktoken
+
+# Vector database
+chromadb
+
+# API and web dependencies
+requests
+flask-cors
+plotly
+altair
+
+# Utility dependencies
+python-dotenv
+pyyaml
+python-dateutil
+
+# Development and testing
+pytest
+black
+flake8
+mypy
+
+# Additional utilities
+tqdm
+scipy
+scikit-learn

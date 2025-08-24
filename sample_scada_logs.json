@@ -1,0 +1,1602 @@
+[
+  {
+    "timestamp": "2025-08-17 20:50:39.754203",
+    "severity": "CRITICAL",
+    "component": "RTU_003",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000001",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 00:53:39.754274",
+    "severity": "INFO",
+    "component": "RTU_002",
+    "message": "Communication timeout with device RTU_002",
+    "event_id": "EVT_000002",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 21:19:39.754297",
+    "severity": "INFO",
+    "component": "RTU_001",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000003",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 04:13:39.754312",
+    "severity": "WARNING",
+    "component": "RTU_002",
+    "message": "Current reading: 707.2 A detected",
+    "event_id": "EVT_000004",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-20 06:31:39.754341",
+    "severity": "INFO",
+    "component": "RTU_002",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000005",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 23:40:39.754352",
+    "severity": "ERROR",
+    "component": "SUBSTATION_B",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000006",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 04:23:39.754363",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB02",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000007",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 05:10:39.754373",
+    "severity": "ERROR",
+    "component": "RTU_001",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000008",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-17 22:46:39.754382",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_A",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000009",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 03:03:39.754392",
+    "severity": "INFO",
+    "component": "RTU_003",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000010",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 21:49:39.754401",
+    "severity": "ERROR",
+    "component": "RTU_001",
+    "message": "Communication timeout with device RTU_001",
+    "event_id": "EVT_000011",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 11:15:39.754413",
+    "severity": "WARNING",
+    "component": "SUBSTATION_A",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000012",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 10:36:39.754423",
+    "severity": "ERROR",
+    "component": "SUBSTATION_A",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000013",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 13:42:39.754433",
+    "severity": "WARNING",
+    "component": "RTU_001",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000014",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 03:15:39.754443",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_B",
+    "message": "System frequency deviation: 59.92 Hz",
+    "event_id": "EVT_000015",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 00:02:39.754457",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_A",
+    "message": "System frequency deviation: 60.07 Hz",
+    "event_id": "EVT_000016",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 18:18:39.754470",
+    "severity": "INFO",
+    "component": "SUBSTATION_B",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000017",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 21:42:39.754480",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB02",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000018",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 09:22:39.754490",
+    "severity": "WARNING",
+    "component": "RTU_003",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000019",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-21 21:47:39.754630",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_B",
+    "message": "Power flow: 228.1 MW recorded",
+    "event_id": "EVT_000020",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-18 00:03:39.754659",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T2",
+    "message": "System frequency deviation: 60.11 Hz",
+    "event_id": "EVT_000021",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-18 10:35:39.754675",
+    "severity": "INFO",
+    "component": "RTU_003",
+    "message": "Power flow: 27.42 MW recorded",
+    "event_id": "EVT_000022",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-22 02:13:39.754690",
+    "severity": "ERROR",
+    "component": "RTU_001",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000023",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 19:26:39.754700",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_B",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000024",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 03:07:39.754711",
+    "severity": "INFO",
+    "component": "RTU_002",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000025",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 04:23:39.754721",
+    "severity": "INFO",
+    "component": "BREAKER_CB02",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000026",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-22 21:22:39.754732",
+    "severity": "ERROR",
+    "component": "BREAKER_CB01",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000027",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 16:04:39.754741",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB02",
+    "message": "Power flow: 38.12 MW recorded",
+    "event_id": "EVT_000028",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 08:57:39.754753",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB01",
+    "message": "Temperature warning: 119.6 \u00b0C at transformer",
+    "event_id": "EVT_000029",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 10:05:39.754766",
+    "severity": "CRITICAL",
+    "component": "RTU_003",
+    "message": "System frequency deviation: 59.76 Hz",
+    "event_id": "EVT_000030",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-24 14:18:39.754779",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_B",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000031",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-23 14:42:39.754790",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T1",
+    "message": "Power flow: 390.39 MW recorded",
+    "event_id": "EVT_000032",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-24 18:38:39.754803",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000033",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-20 04:02:39.754813",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_A",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000034",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-19 13:59:39.754824",
+    "severity": "WARNING",
+    "component": "TRANSFORMER_T2",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000035",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 09:26:39.754833",
+    "severity": "INFO",
+    "component": "RTU_001",
+    "message": "Voltage level nominal at 302.0 kV",
+    "event_id": "EVT_000036",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-19 11:40:39.754846",
+    "severity": "INFO",
+    "component": "SUBSTATION_A",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000037",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-18 09:39:39.754856",
+    "severity": "INFO",
+    "component": "TRANSFORMER_T2",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000038",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 06:24:39.754865",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_A",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000039",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-21 19:39:39.754879",
+    "severity": "DEBUG",
+    "component": "RTU_001",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000040",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 18:41:39.754889",
+    "severity": "WARNING",
+    "component": "SUBSTATION_A",
+    "message": "Communication timeout with device SUBSTATION_A",
+    "event_id": "EVT_000041",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 20:56:39.754900",
+    "severity": "CRITICAL",
+    "component": "RTU_002",
+    "message": "Temperature warning: 100.1 \u00b0C at transformer",
+    "event_id": "EVT_000042",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 01:39:39.754914",
+    "severity": "CRITICAL",
+    "component": "RTU_003",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000043",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 18:58:39.754923",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000044",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 22:38:39.754933",
+    "severity": "CRITICAL",
+    "component": "RTU_002",
+    "message": "System frequency deviation: 59.86 Hz",
+    "event_id": "EVT_000045",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 00:49:39.754946",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB01",
+    "message": "Communication timeout with device BREAKER_CB01",
+    "event_id": "EVT_000046",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 04:58:39.754956",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB02",
+    "message": "Backup power source engaged",
+    "event_id": "EVT_000047",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 23:40:39.754966",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T2",
+    "message": "System frequency deviation: 59.69 Hz",
+    "event_id": "EVT_000048",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 02:33:39.754978",
+    "severity": "DEBUG",
+    "component": "RTU_002",
+    "message": "Temperature warning: 90.0 \u00b0C at transformer",
+    "event_id": "EVT_000049",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 01:48:39.754991",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000050",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-22 23:52:39.755001",
+    "severity": "ERROR",
+    "component": "BREAKER_CB02",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000051",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-18 20:26:39.755012",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T2",
+    "message": "Temperature warning: 110.8 \u00b0C at transformer",
+    "event_id": "EVT_000052",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 06:18:39.755024",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T1",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000053",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 10:26:39.755034",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB01",
+    "message": "Power flow: 434.26 MW recorded",
+    "event_id": "EVT_000054",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 14:32:39.755047",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T1",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000055",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 04:25:39.755056",
+    "severity": "INFO",
+    "component": "RTU_002",
+    "message": "Power flow: 417.81 MW recorded",
+    "event_id": "EVT_000056",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 06:32:39.755068",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T2",
+    "message": "Communication timeout with device TRANSFORMER_T2",
+    "event_id": "EVT_000057",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 08:53:39.755079",
+    "severity": "WARNING",
+    "component": "BREAKER_CB01",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000058",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 17:23:39.755092",
+    "severity": "DEBUG",
+    "component": "RTU_001",
+    "message": "Backup power source engaged",
+    "event_id": "EVT_000059",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 03:01:39.755103",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Power flow: 103.69 MW recorded",
+    "event_id": "EVT_000060",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-24 11:46:39.755116",
+    "severity": "WARNING",
+    "component": "TRANSFORMER_T1",
+    "message": "Power flow: 32.03 MW recorded",
+    "event_id": "EVT_000061",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-18 12:46:39.755129",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T2",
+    "message": "Power flow: 301.72 MW recorded",
+    "event_id": "EVT_000062",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 13:26:39.755142",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB02",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000063",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 13:21:39.755151",
+    "severity": "WARNING",
+    "component": "SUBSTATION_A",
+    "message": "Current reading: 206.9 A detected",
+    "event_id": "EVT_000064",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 12:19:39.755164",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T2",
+    "message": "Temperature warning: 104.5 \u00b0C at transformer",
+    "event_id": "EVT_000065",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 14:10:39.755196",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T2",
+    "message": "System frequency deviation: 60.11 Hz",
+    "event_id": "EVT_000066",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 08:15:39.755209",
+    "severity": "ERROR",
+    "component": "RTU_001",
+    "message": "Current reading: 1225.2 A detected",
+    "event_id": "EVT_000067",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 01:49:39.755222",
+    "severity": "WARNING",
+    "component": "SUBSTATION_B",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000068",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 18:09:39.755232",
+    "severity": "INFO",
+    "component": "RTU_003",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000069",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 21:31:39.755243",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_B",
+    "message": "Backup power source engaged",
+    "event_id": "EVT_000070",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-22 23:46:39.755254",
+    "severity": "INFO",
+    "component": "BREAKER_CB01",
+    "message": "Communication timeout with device BREAKER_CB01",
+    "event_id": "EVT_000071",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-17 23:29:39.755266",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB02",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000072",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-23 09:20:39.755277",
+    "severity": "ERROR",
+    "component": "BREAKER_CB01",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000073",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 06:53:39.755286",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Voltage level nominal at 221.2 kV",
+    "event_id": "EVT_000074",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 11:54:39.755300",
+    "severity": "DEBUG",
+    "component": "RTU_002",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000075",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 12:03:39.755310",
+    "severity": "WARNING",
+    "component": "TRANSFORMER_T2",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000076",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-23 17:56:39.755320",
+    "severity": "CRITICAL",
+    "component": "RTU_001",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000077",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-18 08:50:39.755332",
+    "severity": "ERROR",
+    "component": "SUBSTATION_B",
+    "message": "Power flow: 10.08 MW recorded",
+    "event_id": "EVT_000078",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 12:37:39.755354",
+    "severity": "ERROR",
+    "component": "RTU_003",
+    "message": "Temperature warning: 95.8 \u00b0C at transformer",
+    "event_id": "EVT_000079",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-19 15:16:39.755369",
+    "severity": "WARNING",
+    "component": "TRANSFORMER_T2",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000080",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 12:24:39.755379",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T2",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000081",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 02:00:39.755389",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T1",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000082",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 00:00:39.755399",
+    "severity": "WARNING",
+    "component": "RTU_003",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000083",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 15:57:39.755409",
+    "severity": "ERROR",
+    "component": "SUBSTATION_A",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000084",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-19 07:55:39.755420",
+    "severity": "DEBUG",
+    "component": "RTU_001",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000085",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 10:10:39.755430",
+    "severity": "ERROR",
+    "component": "RTU_003",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000086",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-22 14:25:39.755440",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_B",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000087",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 02:09:39.755450",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T1",
+    "message": "System frequency deviation: 59.77 Hz",
+    "event_id": "EVT_000088",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 21:05:39.755463",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T1",
+    "message": "Temperature warning: 63.7 \u00b0C at transformer",
+    "event_id": "EVT_000089",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 04:59:39.755476",
+    "severity": "INFO",
+    "component": "SUBSTATION_A",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000090",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 20:46:39.755486",
+    "severity": "INFO",
+    "component": "BREAKER_CB01",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000091",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 12:12:39.755495",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_A",
+    "message": "Temperature warning: 113.1 \u00b0C at transformer",
+    "event_id": "EVT_000092",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 12:13:39.755508",
+    "severity": "INFO",
+    "component": "SUBSTATION_A",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000093",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 12:40:39.755518",
+    "severity": "INFO",
+    "component": "RTU_002",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000094",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 18:45:39.755528",
+    "severity": "INFO",
+    "component": "SUBSTATION_B",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000095",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-24 07:15:39.755538",
+    "severity": "WARNING",
+    "component": "RTU_002",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000096",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-18 23:49:39.755582",
+    "severity": "ERROR",
+    "component": "BREAKER_CB02",
+    "message": "Communication timeout with device BREAKER_CB02",
+    "event_id": "EVT_000097",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 02:05:39.755611",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T1",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000098",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-24 19:09:39.755623",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T2",
+    "message": "Backup power source engaged",
+    "event_id": "EVT_000099",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 04:33:39.755634",
+    "severity": "DEBUG",
+    "component": "RTU_003",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000100",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 05:23:39.755644",
+    "severity": "ERROR",
+    "component": "RTU_001",
+    "message": "Temperature warning: 115.1 \u00b0C at transformer",
+    "event_id": "EVT_000101",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 07:23:39.755658",
+    "severity": "INFO",
+    "component": "TRANSFORMER_T2",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000102",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 02:49:39.755667",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_B",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000103",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-21 11:56:39.755678",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T2",
+    "message": "System frequency deviation: 59.57 Hz",
+    "event_id": "EVT_000104",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 23:33:39.755742",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB01",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000105",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 14:48:39.755755",
+    "severity": "INFO",
+    "component": "TRANSFORMER_T2",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000106",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 07:05:39.755767",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T1",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000107",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-17 22:44:39.755778",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T2",
+    "message": "System frequency deviation: 59.74 Hz",
+    "event_id": "EVT_000108",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 17:32:39.755790",
+    "severity": "INFO",
+    "component": "RTU_002",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000109",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 09:14:39.755801",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T2",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000110",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 21:43:39.755812",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T1",
+    "message": "Current reading: 905.3 A detected",
+    "event_id": "EVT_000111",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-19 16:22:39.755826",
+    "severity": "WARNING",
+    "component": "SUBSTATION_B",
+    "message": "Communication timeout with device SUBSTATION_B",
+    "event_id": "EVT_000112",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-17 23:15:39.755837",
+    "severity": "ERROR",
+    "component": "RTU_002",
+    "message": "Backup power source engaged",
+    "event_id": "EVT_000113",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 17:12:39.755847",
+    "severity": "ERROR",
+    "component": "BREAKER_CB01",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000114",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-19 19:07:39.755858",
+    "severity": "ERROR",
+    "component": "RTU_001",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000115",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 16:24:39.755868",
+    "severity": "CRITICAL",
+    "component": "RTU_003",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000116",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 09:05:39.755878",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_B",
+    "message": "Communication timeout with device SUBSTATION_B",
+    "event_id": "EVT_000117",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-24 12:00:39.755973",
+    "severity": "WARNING",
+    "component": "SUBSTATION_B",
+    "message": "Current reading: 1653.9 A detected",
+    "event_id": "EVT_000118",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 22:29:39.755988",
+    "severity": "WARNING",
+    "component": "RTU_001",
+    "message": "Power flow: 332.78 MW recorded",
+    "event_id": "EVT_000119",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-21 23:41:39.756013",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T1",
+    "message": "Temperature warning: 65.9 \u00b0C at transformer",
+    "event_id": "EVT_000120",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-20 01:03:39.756027",
+    "severity": "ERROR",
+    "component": "RTU_003",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000121",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 17:44:39.756036",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_B",
+    "message": "Voltage level nominal at 458.5 kV",
+    "event_id": "EVT_000122",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 22:19:39.756049",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000123",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 17:33:39.756058",
+    "severity": "WARNING",
+    "component": "RTU_001",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000124",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-20 15:21:39.756069",
+    "severity": "WARNING",
+    "component": "RTU_003",
+    "message": "Communication timeout with device RTU_003",
+    "event_id": "EVT_000125",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 22:02:39.756079",
+    "severity": "CRITICAL",
+    "component": "RTU_002",
+    "message": "Communication timeout with device RTU_002",
+    "event_id": "EVT_000126",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 00:50:39.756089",
+    "severity": "CRITICAL",
+    "component": "RTU_001",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000127",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 01:03:39.756098",
+    "severity": "ERROR",
+    "component": "BREAKER_CB02",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000128",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 01:13:39.756107",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T1",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000129",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 00:02:39.756116",
+    "severity": "WARNING",
+    "component": "TRANSFORMER_T2",
+    "message": "Power flow: 423.25 MW recorded",
+    "event_id": "EVT_000130",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 06:12:39.756128",
+    "severity": "INFO",
+    "component": "TRANSFORMER_T2",
+    "message": "Power flow: 442.8 MW recorded",
+    "event_id": "EVT_000131",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-18 15:28:39.756145",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB02",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000132",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 20:06:39.756155",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB01",
+    "message": "Temperature warning: 62.3 \u00b0C at transformer",
+    "event_id": "EVT_000133",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-19 04:18:39.756169",
+    "severity": "DEBUG",
+    "component": "RTU_001",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000134",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 10:41:39.756178",
+    "severity": "INFO",
+    "component": "RTU_002",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000135",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 18:20:39.756188",
+    "severity": "ERROR",
+    "component": "RTU_002",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000136",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 19:00:39.756202",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000137",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 16:41:39.756216",
+    "severity": "CRITICAL",
+    "component": "RTU_002",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000138",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-20 03:07:39.756226",
+    "severity": "ERROR",
+    "component": "RTU_003",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000139",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 06:49:39.756236",
+    "severity": "WARNING",
+    "component": "SUBSTATION_B",
+    "message": "Temperature warning: 87.4 \u00b0C at transformer",
+    "event_id": "EVT_000140",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-23 09:57:39.756248",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB02",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000141",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-24 09:04:39.756259",
+    "severity": "DEBUG",
+    "component": "RTU_002",
+    "message": "Current reading: 821.6 A detected",
+    "event_id": "EVT_000142",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 05:09:39.756271",
+    "severity": "DEBUG",
+    "component": "RTU_003",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000143",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-23 15:04:39.756281",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T1",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000144",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-23 01:16:39.756291",
+    "severity": "ERROR",
+    "component": "SUBSTATION_B",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000145",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 16:43:39.756301",
+    "severity": "CRITICAL",
+    "component": "RTU_001",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000146",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-18 04:37:39.756311",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T2",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000147",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 19:18:39.756321",
+    "severity": "ERROR",
+    "component": "RTU_003",
+    "message": "System frequency deviation: 59.76 Hz",
+    "event_id": "EVT_000148",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-20 23:19:39.756334",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_A",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000149",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-20 10:01:39.756345",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB01",
+    "message": "Power flow: 247.01 MW recorded",
+    "event_id": "EVT_000150",
+    "user": "OPERATOR_3"
+  },
+  {
+    "timestamp": "2025-08-22 08:34:39.756366",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB01",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000151",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-22 04:03:39.756377",
+    "severity": "INFO",
+    "component": "RTU_003",
+    "message": "System frequency deviation: 59.72 Hz",
+    "event_id": "EVT_000152",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 03:32:39.756389",
+    "severity": "WARNING",
+    "component": "SUBSTATION_A",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000153",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 09:22:39.756399",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T2",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000154",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-19 09:23:39.756409",
+    "severity": "INFO",
+    "component": "SUBSTATION_A",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000155",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 18:39:39.756418",
+    "severity": "WARNING",
+    "component": "RTU_001",
+    "message": "Backup power source engaged",
+    "event_id": "EVT_000156",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 21:45:39.756432",
+    "severity": "ERROR",
+    "component": "SUBSTATION_A",
+    "message": "Power flow: 301.2 MW recorded",
+    "event_id": "EVT_000157",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-21 05:38:39.756445",
+    "severity": "ERROR",
+    "component": "RTU_002",
+    "message": "Voltage level nominal at 473.3 kV",
+    "event_id": "EVT_000158",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-22 13:47:39.756458",
+    "severity": "INFO",
+    "component": "TRANSFORMER_T2",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000159",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 19:54:39.756467",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB01",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000160",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 14:53:39.756476",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_A",
+    "message": "Temperature warning: 113.9 \u00b0C at transformer",
+    "event_id": "EVT_000161",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 10:36:39.756489",
+    "severity": "INFO",
+    "component": "BREAKER_CB01",
+    "message": "Protective relay operation detected",
+    "event_id": "EVT_000162",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 20:34:39.756498",
+    "severity": "ERROR",
+    "component": "BREAKER_CB02",
+    "message": "Current reading: 289.0 A detected",
+    "event_id": "EVT_000163",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-23 23:43:39.756512",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000164",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 00:10:39.756521",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_A",
+    "message": "Current reading: 428.8 A detected",
+    "event_id": "EVT_000165",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 10:52:39.756533",
+    "severity": "CRITICAL",
+    "component": "RTU_002",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000166",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 18:03:39.756546",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_B",
+    "message": "Power flow: 61.32 MW recorded",
+    "event_id": "EVT_000167",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 13:17:39.756594",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_B",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000168",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-18 19:47:39.756611",
+    "severity": "CRITICAL",
+    "component": "RTU_003",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000169",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 23:37:39.756621",
+    "severity": "INFO",
+    "component": "BREAKER_CB01",
+    "message": "Current reading: 1156.7 A detected",
+    "event_id": "EVT_000170",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 01:30:39.756640",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_B",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000171",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-22 22:06:39.756651",
+    "severity": "DEBUG",
+    "component": "SUBSTATION_A",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000172",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 12:24:39.756660",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T2",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000173",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 06:43:39.756670",
+    "severity": "WARNING",
+    "component": "TRANSFORMER_T1",
+    "message": "Grid synchronization established",
+    "event_id": "EVT_000174",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 13:28:39.756680",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T2",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000175",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 02:13:39.756693",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB01",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000176",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 06:30:39.756703",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_B",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000177",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-18 04:36:39.756714",
+    "severity": "WARNING",
+    "component": "SUBSTATION_B",
+    "message": "Manual operator intervention required",
+    "event_id": "EVT_000178",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-23 19:48:39.756724",
+    "severity": "WARNING",
+    "component": "BREAKER_CB01",
+    "message": "Equipment maintenance required",
+    "event_id": "EVT_000179",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 21:16:39.756733",
+    "severity": "WARNING",
+    "component": "RTU_003",
+    "message": "System frequency deviation: 59.7 Hz",
+    "event_id": "EVT_000180",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-23 11:36:39.756745",
+    "severity": "INFO",
+    "component": "SUBSTATION_B",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000181",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 08:51:39.756755",
+    "severity": "WARNING",
+    "component": "BREAKER_CB02",
+    "message": "System frequency deviation: 60.28 Hz",
+    "event_id": "EVT_000182",
+    "user": "OPERATOR_4"
+  },
+  {
+    "timestamp": "2025-08-19 08:28:39.756767",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB02",
+    "message": "Communication timeout with device BREAKER_CB02",
+    "event_id": "EVT_000183",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 15:38:39.756778",
+    "severity": "CRITICAL",
+    "component": "RTU_001",
+    "message": "Power flow: 350.54 MW recorded",
+    "event_id": "EVT_000184",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-24 02:30:39.756799",
+    "severity": "INFO",
+    "component": "SUBSTATION_A",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000185",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-20 14:58:39.756808",
+    "severity": "ERROR",
+    "component": "TRANSFORMER_T2",
+    "message": "Backup power source engaged",
+    "event_id": "EVT_000186",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-21 15:36:39.756817",
+    "severity": "CRITICAL",
+    "component": "TRANSFORMER_T1",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000187",
+    "user": "OPERATOR_1"
+  },
+  {
+    "timestamp": "2025-08-18 15:45:39.756827",
+    "severity": "DEBUG",
+    "component": "BREAKER_CB02",
+    "message": "Voltage level nominal at 312.1 kV",
+    "event_id": "EVT_000188",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-22 10:09:39.756840",
+    "severity": "INFO",
+    "component": "RTU_003",
+    "message": "Network topology change detected",
+    "event_id": "EVT_000189",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 11:41:39.756849",
+    "severity": "WARNING",
+    "component": "RTU_002",
+    "message": "Current reading: 1591.5 A detected",
+    "event_id": "EVT_000190",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-18 08:04:39.756880",
+    "severity": "WARNING",
+    "component": "TRANSFORMER_T2",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000191",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-23 22:11:39.756891",
+    "severity": "ERROR",
+    "component": "RTU_001",
+    "message": "Voltage level nominal at 148.4 kV",
+    "event_id": "EVT_000192",
+    "user": "OPERATOR_5"
+  },
+  {
+    "timestamp": "2025-08-22 15:57:39.756905",
+    "severity": "INFO",
+    "component": "TRANSFORMER_T2",
+    "message": "Voltage level nominal at 53.2 kV",
+    "event_id": "EVT_000193",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-24 09:52:39.756917",
+    "severity": "CRITICAL",
+    "component": "RTU_001",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000194",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 17:23:39.756927",
+    "severity": "CRITICAL",
+    "component": "SUBSTATION_A",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000195",
+    "user": "OPERATOR_2"
+  },
+  {
+    "timestamp": "2025-08-22 16:16:39.756941",
+    "severity": "DEBUG",
+    "component": "RTU_001",
+    "message": "Temperature warning: 77.6 \u00b0C at transformer",
+    "event_id": "EVT_000196",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 21:53:39.756954",
+    "severity": "DEBUG",
+    "component": "RTU_001",
+    "message": "Automatic load shedding activated",
+    "event_id": "EVT_000197",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 20:48:39.756965",
+    "severity": "DEBUG",
+    "component": "TRANSFORMER_T2",
+    "message": "Current reading: 1061.8 A detected",
+    "event_id": "EVT_000198",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-19 09:08:39.756977",
+    "severity": "INFO",
+    "component": "BREAKER_CB02",
+    "message": "Alarm condition cleared",
+    "event_id": "EVT_000199",
+    "user": "SYSTEM"
+  },
+  {
+    "timestamp": "2025-08-18 18:35:39.756999",
+    "severity": "CRITICAL",
+    "component": "BREAKER_CB02",
+    "message": "Load transfer completed successfully",
+    "event_id": "EVT_000200",
+    "user": "SYSTEM"
+  }
+]
