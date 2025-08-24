@@ -1,0 +1,19 @@
+log_analysis_ai_dashboard/
+├── backend/
+│   ├── api_log_analysis_backend.py
+│   ├── log_analysis_guardrails.py
+│   ├── chromadb_log_vector_store.py
+│   ├── azure_openai_client.py
+│   ├── ollama_client.py
+│   ├── sample_logs_800.json
+│   └── utils_log_ingest.py
+├── frontend/
+│   └── streamlit_log_dashboard.py
+├── tests/
+│   └── test_log_analysis_system.py
+├── requirements.txt
+├── .env.template
+├── run_backend.sh
+├── run_dashboard.sh
+├── setup_project.sh
+├── README.md
